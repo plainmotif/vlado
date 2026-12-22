@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16161d"/>
+      <stop offset="1" stop-color="#0b0b0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g fill="none" stroke="#c9a961" stroke-opacity=".35" stroke-width="3">
+    <path d="M560 470c-24 0-42-14-42-32s18-30 40-30c20 0 34 12 34 28 0 22-26 34-46 42-22 9-34 20-34 34"/>
+    <circle cx="470" cy="540" r="34"/>
+    <path d="M504 540V330l160-40v210"/>
+    <circle cx="630" cy="500" r="34"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Georgia,serif"
+        font-size="30" fill="#4a4850">zdjęcie — do podmiany</text>
+</svg>
